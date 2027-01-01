@@ -1,4 +1,4 @@
-# Financial-Econometrics
+# Financial Econometrics: Quantitative Approach
 This book provides a modern, up-to-date presentation of financial econometrics. It is written for finance students and practitioners in the financial services sector.
 
 Mathematical models were initially and primarily used in the derivatives business, but they have progressively conquered all areas of risk management and are now widely used in portfolio construction as well. The choice of topics and the walk-through examples in this book reflect the current use of modeling across all areas of investment management.
